@@ -15,3 +15,4 @@ http://localhost:5000
 - Frontend: HTML, CSS, JavaScript
 - Backend: Node.js, Express
 - No database, no paid APIs
+# mini-fullstack-chatbot
